@@ -1,20 +1,7 @@
 #include <stdlib.h>
 #include "binary_trees.h"
 
-binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value)
-{
-	binary_tree_t *old_left;
-	binary_tree_t *new_node;
-
-	new_node = binary_tree_node(parent, value);
-
-	if (new_node == NULL)
-		return (NULL);
-}
-#include <stdlib.h>
-#include "binary_trees.h"
-
-	  /**
+/**
  * binary_tree_insert_left - Inserts a node as the left-child of another node
  * @parent: Pointer to the node to insert the left-child in
  * @value: Value to store in the new node
