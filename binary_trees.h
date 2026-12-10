@@ -35,6 +35,6 @@ size_t binary_tree_height_b(const binary_tree_t *tree);
 int binary_tree_balance(const binary_tree_t *tree);
 int binary_tree_is_full(const binary_tree_t *tree);
 static size_t binary_tree_depth_p(const binary_tree_t *tree);
-static int is_perfect_recursive(const binary_tree_t *tree, size_t depth, size_t level).
+static int is_perfect_recursive(const binary_tree_t *tree, size_t depth, size_t level);
 
 #endif /* _BINARY_TREES_H_ */
